@@ -709,7 +709,7 @@ def add_title_block(doc: Document):
     p.alignment = WD_ALIGN_PARAGRAPH.CENTER
     p.paragraph_format.space_after = Pt(2)
     p.paragraph_format.space_after = Pt(10)
-    set_font(p.add_run("Mrityunjay Gupta"), size=11)
+    set_font(p.add_run("Jevesh Jain"), size=11)
 
 
 def add_abstract_block(doc: Document):
@@ -1124,7 +1124,7 @@ def build():
     # Document metadata and compatibility settings
     doc.core_properties.title = "Physiology-Constrained Reconstruction of Censored Spirometry"
     doc.core_properties.subject = "IEEE-style research manuscript"
-    doc.core_properties.author = "Mrityunjay Gupta"
+    doc.core_properties.author = "Jevesh Jain"
     doc.core_properties.keywords = "spirometry, censored time series, inverse modeling, selective prediction, COPD screening"
 
     settings = doc.settings._element

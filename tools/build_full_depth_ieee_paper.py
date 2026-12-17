@@ -145,7 +145,7 @@ def build() -> None:
         elif text in PLAINER_PARAGRAPHS:
             replace_paragraph_text(paragraph, PLAINER_PARAGRAPHS[text])
 
-    doc.core_properties.author = "Mrityunjay Gupta"
+    doc.core_properties.author = "Jevesh Jain"
     doc.core_properties.subject = "Full-depth IEEE-style research manuscript"
     doc.save(OUT)
     print(OUT)
